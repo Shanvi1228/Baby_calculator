@@ -1,6 +1,4 @@
-# docscanner
-
-A new Flutter project.
+Calculator
 
 ## Getting Started
 
